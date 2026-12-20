@@ -16,7 +16,6 @@ enum custom_keycodes {
     KC_SPOT = QK_USER,
     KC_DICT,
     KC_DND,
-    KC_LOCK
 };
 
 #define KC_QWERTY PDF(_QWERTY)
@@ -35,7 +34,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 /*
  * QWERTY
  * ,-----------------------------------------.                    ,-----------------------------------------.
- * |  `   |   1  |   2  |   3  |   4  |   5  |                    |   6  |   7  |   8  |   9  |   0  |  \   |
+ * |  `   |   1  |   2  |   3  |   4  |   5  |                    |   6  |   7  |   8  |   9  |   0  |  -   |
  * |------+------+------+------+------+------|                    |------+------+------+------+------+------|
  * | Tab  |   Q  |   W  |   E  |   R  |   T  |                    |   Y  |   U  |   I  |   O  |   P  | Bspc |
  * |------+------+------+------+------+------|                    |------+------+------+------+------+------|
@@ -43,7 +42,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |------+------+------+------+------+------|  MUTE |    |       |------+------+------+------+------+------|
  * |LShift|   Z  |   X  |   C  |   V  |   B  |-------|    |-------|   N  |   M  |   ,  |   .  |   /  |RShift|
  * `-----------------------------------------/       /     \      \-----------------------------------------'
- *            | LGUI | LAlt | LCTR |LOWER | /Enter  /       \Space \  |RAISE | RCTR | RAlt | RGUI |
+ *            | LGUI | LAlt |LOWER |Enter | /TT LOW/       \TT RAI\  |Space |RAISE | LAlt | RGUI |
  *            |      |      |      |      |/       /         \      \ |      |      |      |      |
  *            `----------------------------------'           '------''---------------------------'
  */
@@ -58,7 +57,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 /*
  * GALLIUM
  * ,-----------------------------------------.                    ,-----------------------------------------.
- * |  `   |   1  |   2  |   3  |   4  |   5  |                    |   6  |   7  |   8  |   9  |   0  |  \   |
+ * |  `   |   1  |   2  |   3  |   4  |   5  |                    |   6  |   7  |   8  |   9  |   0  |  -   |
  * |------+------+------+------+------+------|                    |------+------+------+------+------+------|
  * | Tab  |   B  |   L  |   D  |   C  |   V  |                    |   J  |   Y  |   O  |   U  |   ,  | Bspc |
  * |------+------+------+------+------+------|                    |------+------+------+------+------+------|
@@ -66,7 +65,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |------+------+------+------+------+------|  MUTE |    |       |------+------+------+------+------+------|
  * |LShift|   X  |   Q  |   M  |   W  |   Z  |-------|    |-------|   K  |   F  |   '  |   ;  |   .  |RShift|
  * `-----------------------------------------/       /     \      \-----------------------------------------'
- *            | LGUI | LAlt | LCTR |LOWER | /Enter  /       \Space \  |RAISE | RCTR | RAlt | RGUI |
+ *            | LGUI | LAlt |LOWER |Enter | /TT LOW/       \TT RAI\  |Space |RAISE | LAlt | RGUI |
  *            |      |      |      |      |/       /         \      \ |      |      |      |      |
  *            `----------------------------------'           '------''---------------------------'
  */
@@ -88,7 +87,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |------+------+------+------+------+------|  MUTE |    |       |------+------+------+------+------+------|
  * |  ;   |  =   |  -   |   |  |   >  |   ~  |-------|    |-------|   0  |   1  |   2  |   3  |   \  |      |
  * `-----------------------------------------/       /     \      \-----------------------------------------'
- *            | LGUI | LAlt | LCTR |LOWER | /Enter  /       \Space \  |RAISE | RCTR | RAlt | RGUI |
+ *            |      |      |      |      | /      /       \      \  |      |ADJUST|      |      |
  *            |      |      |      |      |/       /         \      \ |      |      |      |      |
  *            `----------------------------------'           '------''---------------------------'
  */
@@ -109,7 +108,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |------+------+------+------+------+------|  MUTE |    |       |------+------+------+------+------+------|
  * |      |  F1  |  F2  |  F3  | F12  |      |-------|    |-------|  Strt| PgDn | PgUp |  End |  D   |      |
  * `-----------------------------------------/       /     \      \-----------------------------------------'
- *            | LGUI | LAlt | LCTR |LOWER | /Enter  /       \Space \  |RAISE | RCTR | RAlt | RGUI |
+ *            |      |      |ADJUST|      | /      /       \      \  |      |      |      |      |
  *            |      |      |      |      |/       /         \      \ |      |      |      |      |
  *            `----------------------------------'           '------''---------------------------'
  */
@@ -130,13 +129,13 @@ G(KC_TAB),         KC_F7,         KC_F8,         KC_F9,         KC_F10,  XXXXXXX
  * |------+------+------+------+------+------|  MUTE |    |       |------+------+------+------+------+------|
  * |      |      | QWER | GALL |      |      |-------|    |-------|      | PREV | PLAY | NEXT |      |      |
  * `-----------------------------------------/       /     \      \-----------------------------------------'
- *            | LGUI | LAlt | LCTR |LOWER | /Enter  /       \Space \  |RAISE | RCTR | RAlt | RGUI |
+ *            |      |      |      |      | /      /       \      \  |      |      |      |      |
  *            |      |      |      |      |/       /         \      \ |      |      |      |      |
  *            `----------------------------------'           '------''---------------------------'
  */
   [_ADJUST] = LAYOUT(
-  XXXXXXX , DB_TOGG,   XXXXXXX,    XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-  QK_BOOT , XXXXXXX,   XXXXXXX,    XXXXXXX, CG_TOGG, XXXXXXX,                   KC_BRID, KC_BRIU, KC_MCTL, KC_SPOT, KC_DICT,  KC_DND,
+  XXXXXXX , XXXXXXX,   XXXXXXX,    XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+  QK_BOOT , XXXXXXX,   XXXXXXX,    XXXXXXX, XXXXXXX, XXXXXXX,                   KC_BRID, KC_BRIU, KC_MCTL, KC_SPOT, KC_DICT,  KC_DND,
   XXXXXXX , XXXXXXX,   CG_TOGG,    XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, KC_VOLD, KC_MUTE, KC_VOLU, XXXXXXX, XXXXXXX,
   XXXXXXX , XXXXXXX, KC_QWERTY, KC_GALLIUM, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_MPRV, KC_MPLY, KC_MNXT, XXXXXXX, XXXXXXX,
                           _______, _______, _______, _______, _______, _______, _______, _______, _______, _______
@@ -166,73 +165,31 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
                 host_system_send(0);
             }
             return false;
-        case KC_LOCK:
-            if (record->event.pressed) {
-                host_consumer_send(0x19e);
-            } else {
-                host_consumer_send(0);
-            }
-            return false;
-        case KC_LPAD:
-            if (record->event.pressed) {
-                host_consumer_send(0x2a0);
-            } else {
-                host_consumer_send(0);
-            }
-            return false;
         case LGUI_T(KC_EXLM):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
-                if (record->event.pressed) {
-                    register_mods(mod_config(MOD_LSFT));
-                } else {
-                    unregister_mods(mod_config(MOD_LSFT));
-                }
-            }
-            break;
         case LALT_T(KC_AT):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
-                if (record->event.pressed) {
-                    register_mods(mod_config(MOD_LSFT));
-                } else {
-                    unregister_mods(mod_config(MOD_LSFT));
-                }
-            }
-            break;
         case LCTL_T(KC_HASH):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
-                if (record->event.pressed) {
-                    register_mods(mod_config(MOD_LSFT));
-                } else {
-                    unregister_mods(mod_config(MOD_LSFT));
-                }
-            }
-            break;
         case LSFT_T(KC_DLR):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
-                if (record->event.pressed) {
-                    register_mods(mod_config(MOD_LSFT));
-                } else {
-                    unregister_mods(mod_config(MOD_LSFT));
-                }
-            }
-            break;
         case RGUI_T(KC_LCBR):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
+            // Mod-taps drop the Shift from shifted keycodes, so send it here.
+            if (record->tap.count > 0) {
+                const uint16_t shifted_keycode = LSFT(QK_MOD_TAP_GET_TAP_KEYCODE(keycode));
                 if (record->event.pressed) {
-                    register_mods(mod_config(MOD_LSFT));
+                    register_code16(shifted_keycode);
                 } else {
-                    unregister_mods(mod_config(MOD_LSFT));
+                    unregister_code16(shifted_keycode);
                 }
+                return false;
             }
             break;
         case LSFT_T(CW_TOGG):
         case RSFT_T(CW_TOGG):
-            if (record->tap.count == 1 && !record->tap.interrupted) {
+            if (record->tap.count > 0) {
                 if (record->event.pressed) {
                     caps_word_toggle();
                 }
                 return false;
             }
+            break;
     }
 
     return true;
@@ -282,11 +239,4 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
         default:
             return TAPPING_TERM;
     }
-}
-
-void keyboard_post_init_user(void) {
-  debug_enable=true;
-  debug_matrix=true;
-  //debug_keyboard=true;
-  //debug_mouse=true;
 }
