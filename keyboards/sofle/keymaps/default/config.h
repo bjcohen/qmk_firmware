@@ -17,3 +17,11 @@
 #define TAPPING_TOGGLE 1
 #define FLOW_TAP_TERM 150
 #define SPECULATIVE_HOLD
+// #define USE_I2C
+
+#define SPLIT_POINTING_ENABLE
+#define POINTING_DEVICE_RIGHT
+#define POINTING_DEVICE_DEBUG
+#define CIRQUE_PINNACLE_TAP_ENABLE
+
+// #define RGB_MATRIX_KEYPRESSES // Enables reactive per-key effects
